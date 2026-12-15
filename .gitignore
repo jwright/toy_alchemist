@@ -24,3 +24,6 @@ toy_alchemist-*.tar
 
 # Temporary files, for example, from tests.
 /tmp/
+
+# The escript built by "mix escript.build".
+/alchemist

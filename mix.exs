@@ -5,7 +5,7 @@ defmodule ToyAlchemist.MixProject do
     [
       app: :toy_alchemist,
       version: "0.0.1",
-      elixir: "~> 1.14",
+      elixir: "~> 1.20",
       start_permanent: Mix.env() == :prod,
       deps: deps(),
       escript: escript()
